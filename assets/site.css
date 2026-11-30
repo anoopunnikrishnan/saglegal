@@ -1,0 +1,51 @@
+html { scroll-behavior: smooth; }
+body { font-family: Inter, system-ui, sans-serif; color: #1f2937; background: #fff; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .font-serif { font-family: "Playfair Display", Georgia, serif; }
+
+.nav-link { position: relative; padding: .5rem 0; font-size: .9rem; font-weight: 500; color: #334155; transition: color .2s; }
+.nav-link:hover { color: #0f1f3d; }
+.nav-link::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: #c9a15b; transition: width .25s; }
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-link.active { color: #0f1f3d; font-weight: 600; }
+
+.eyebrow { font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; color: #a8823d; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .8rem 1.5rem; border-radius: .5rem; font-weight: 600; font-size: .9rem; transition: background-color .2s, color .2s, border-color .2s; cursor: pointer; }
+.btn-gold { background: #c9a15b; color: #0b1730; }
+.btn-gold:hover { background: #d8b373; }
+.btn-navy { background: #0f1f3d; color: #fff; }
+.btn-navy:hover { background: #1b2d52; }
+.btn-outline { border: 1px solid rgba(255,255,255,.35); color: #fff; }
+.btn-outline:hover { background: rgba(255,255,255,.1); }
+.btn-outline-dark { border: 1px solid #cbd5e1; color: #0f1f3d; }
+.btn-outline-dark:hover { border-color: #0f1f3d; }
+
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: .75rem; transition: border-color .2s, transform .2s; }
+.card-hover:hover { border-color: #c9a15b; transform: translateY(-2px); }
+
+.field { width: 100%; border: 1px solid #d1d5db; border-radius: .5rem; padding: .75rem .9rem; font-size: .92rem; background: #fff; transition: border-color .2s, outline .2s; }
+.field:focus { outline: 2px solid rgba(201,161,91,.35); border-color: #c9a15b; }
+label.lbl { display: block; font-size: .8rem; font-weight: 600; color: #334155; margin-bottom: .35rem; }
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+.wa-float { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 60; display: flex; align-items: center; gap: .6rem; }
+.wa-btn { width: 3.6rem; height: 3.6rem; border-radius: 9999px; background: #25D366; display: grid; place-items: center; transition: transform .2s; position: relative; }
+.wa-btn:hover { transform: scale(1.07); }
+.wa-btn::before { content: ""; position: absolute; inset: 0; border-radius: 9999px; border: 2px solid #25D366; animation: wa-ping 2.4s ease-out infinite; }
+@keyframes wa-ping { 0% { transform: scale(1); opacity: .7; } 80%, 100% { transform: scale(1.55); opacity: 0; } }
+.wa-label { background: #fff; color: #0f1f3d; border: 1px solid #e5e7eb; font-size: .8rem; font-weight: 600; padding: .5rem .8rem; border-radius: .5rem; white-space: nowrap; }
+@media (max-width: 640px) { .wa-label { display: none; } .wa-float { right: 1rem; bottom: 1rem; } }
+
+.adv-photo { aspect-ratio: 3 / 4; object-fit: cover; background: #e5e7eb; }
+
+/* Shared inner-page banner: identical size and look on About, Cases and Contact */
+.page-hero { background: #0b1730 url("office.jpg") center / cover no-repeat; position: relative; overflow: hidden; height: 300px; display: flex; align-items: center; border-bottom: 3px solid #c9a15b; }
+.page-hero::before { content: ""; position: absolute; inset: 0; background: rgba(11,23,48,.88); }
+.page-hero > div { position: relative; z-index: 1; width: 100%; }
+.page-hero h1 { font-size: 2rem; line-height: 1.15; }
+.page-hero p.lead { font-size: 1rem; line-height: 1.55; max-width: 36rem; }
+@media (min-width: 640px) { .page-hero { height: 320px; } .page-hero h1 { font-size: 2.6rem; } .page-hero p.lead { font-size: 1.1rem; } }
+@media (min-width: 1024px) { .page-hero h1 { font-size: 3rem; } }
