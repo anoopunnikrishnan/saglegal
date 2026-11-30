@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+window.onerror=function(msg,src,line,col,err){window.parent.postMessage({type:'app-error',message:msg,source:src,lineno:line,colno:col,stack:err&&err.stack||''},'*');};
+window.onunhandledrejection=function(e){window.parent.postMessage({type:'app-error',message:'Unhandled promise rejection: '+(e.reason&&e.reason.message||e.reason||'unknown'),stack:e.reason&&e.reason.stack||''},'*');};
+window.addEventListener('error',function(e){var t=e&&e.target;if(t&&t!==window&&t.tagName==='SCRIPT'){var u=t.src||'';window.parent.postMessage({type:'app-error',message:'Failed to load script'+(u?': '+u:' (inline module)'),source:u},'*');}},true);
+(function(){var _f=window.fetch;window.fetch=function(){var a=arguments,u=typeof a[0]==='string'?a[0]:(a[0]&&a[0].url)||'';var p=_f.apply(this,a);p.then(function(r){if(r.status===500){r.clone().text().then(function(b){window.parent.postMessage({type:'fetch-error',url:u,status:500,body:b},'*');}).catch(function(){window.parent.postMessage({type:'fetch-error',url:u,status:500,body:''},'*');});}}).catch(function(e){window.parent.postMessage({type:'fetch-error',url:u,status:0,body:e.message||'fetch failed'},'*');});return p;};})();
+</script>
+<script src="https://builder.puter.com/runtime.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | Varma & Nair Associates, Kochi</title>
+<meta name="description" content="Meet the advocates of Varma & Nair Associates, a Kochi law firm practising litigation, arbitration and mediation.">
+<meta name="theme-color" content="#0f1f3d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tw-config.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <!-- puter-pwa: generated, do not edit -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Varma">
+    <!-- /puter-pwa -->
+</head>
+<body data-page="about">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-hero">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="eyebrow !text-gold">About Us</p>
+      <h1 class="mt-4 font-bold text-white">Our firm and advocates</h1>
+      <p class="lead mt-4 text-white/70">Rigorous advocacy and honest advice for every client.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-5 gap-12">
+      <div class="lg:col-span-3 reveal">
+        <p class="eyebrow">Our Story</p>
+        <h2 class="mt-3 text-3xl font-bold text-navy-800">Practising across forums, for over two decades</h2>
+        <p class="mt-5 text-slate-600 leading-relaxed">SAG Associates is a full-service law firm based in Ernakulam, Kochi. Our advocates appear before the High Court of Kerala, the district and subordinate courts, and tribunals and arbitral institutions across India.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">We handle litigation, arbitration and mediation under one roof, so clients get an honest view on which path — a trial, an arbitral award or a negotiated settlement — best serves their goals, budget and timeline.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">Corporates, institutions, NRIs and families trust us to manage sensitive disputes with discretion, and we are happy to work in English and Malayalam.</p>
+      </div>
+      <div class="lg:col-span-2 grid gap-4 reveal">
+        <div class="card p-6 flex gap-4"><i data-lucide="target" class="h-6 w-6 text-gold-dark shrink-0"></i><div><h3 class="font-sans font-semibold text-navy-800">Our mission</h3><p class="text-sm text-slate-600 mt-1">To deliver accessible, ethical and effective legal representation.</p></div></div>
+        <div class="card p-6 flex gap-4"><i data-lucide="eye" class="h-6 w-6 text-gold-dark shrink-0"></i><div><h3 class="font-sans font-semibold text-navy-800">Our vision</h3><p class="text-sm text-slate-600 mt-1">To be Kerala's most trusted dispute-resolution practice.</p></div></div>
+        <div class="card p-6 flex gap-4"><i data-lucide="landmark" class="h-6 w-6 text-gold-dark shrink-0"></i><div><h3 class="font-sans font-semibold text-navy-800">Our values</h3><p class="text-sm text-slate-600 mt-1">Integrity, diligence, confidentiality and respect for the client.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVOCATES -->
+  <section class="py-20 bg-ivory" id="advocates">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl reveal">
+        <p class="eyebrow">Our Advocates</p>
+        <h2 class="mt-3 text-3xl lg:text-4xl font-bold text-navy-800">The team behind your case</h2>
+        <p class="mt-4 text-slate-600">We advocates, each with a distinct area of focus.</p>
+      </div>
+
+      <!-- Profile card layout: passport-style photo on the left, details on the right.
+           To replace a photo, overwrite the file in assets/advocates/ (advocate-1 ... advocate-5)
+           or change the img src. Duplicate any <article> to add more advocates. -->
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/advocate-1.svg" alt="Portrait of Adv. Sajan Puthenveettil" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Sajan Puthenveettil</h3>
+            <p class="text-sm font-medium text-gold-dark">Founding Partner - Criminal, Civil, Family, MACT</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Leads the firm's High Court and commercial litigation practice, with extensive experience in civil appeals, writs and corporate disputes.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Litigation</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Constitutional</span></div>
+          </div>
+        </article>
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/adv2.png" alt="Portrait of Adv. Anoop Unnikrishnan" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Anoop Unnikrishnan</h3>
+            <p class="text-sm font-medium text-gold-dark">Founding Partner · Cyber Law, Corparate Law</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Adv. Anoop Unnikrishnan combines legal practice with over 17 years of extensive professional experience in the technology and corporate sectors. A technologist by professional background, he brings expertise in software architecture, enterprise application development, cybersecurity, network infrastructure and banking environments, with exposure to multinational organisations and international clients. His multidisciplinary experience provides a strong foundation for understanding complex corporate relationships, commercial disputes and technology-related legal challenges, strengthening his approach to litigation, arbitration and mediation.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Arbitration</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Corporate</span></div>
+          </div>
+        </article>
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/advocate-3.svg" alt="Portrait of Adv. Gopalakrishnan" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Gopalakrishnan</h3>
+            <p class="text-sm font-medium text-gold-dark">Founding Partner· Mediation, Criminal</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Accredited mediator who guides commercial, property and family disputes to practical, enforceable settlements.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Mediation</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Property</span></div>
+          </div>
+        </article>
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/adv4.jpg" alt="Portrait of Adv. Priya Krishnan" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Gigi Antony</h3>
+            <p class="text-sm font-medium text-gold-dark">Founding Partner · Family &amp; MACT</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Adv. Gigi Antony focuses on family law, motor accident claims (MACT) and civil litigation, with regular appearances before courts and experience in representing clients across diverse legal matters. Serving as an accessible point of contact for clients, she plays an important role in understanding their concerns, gathering case details, providing initial legal consultations and developing appropriate legal strategies. Her work encompasses preliminary case assessment, legal research, drafting of pleadings and preparation of cases for effective representation. With a client-focused approach, attention to detail and commitment to effective advocacy, she strives to provide practical legal guidance and solutions tailored to each client's needs.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Family Law</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">MACT</span></div>
+          </div>
+        </article>
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/adv5.jpg" alt="Portrait of Adv. Manilal G" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Manilal G</h3>
+            <p class="text-sm font-medium text-gold-dark">Partner · Corporate &amp; Banking</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Advises banks, NBFCs and companies on recovery, SARFAESI, insolvency and regulatory compliance.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Banking</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Insolvency</span></div>
+          </div>
+        </article>
+
+        <article class="card p-5 sm:p-6 flex gap-5 reveal">
+          <img src="assets/advocates/advocate-5.svg" alt="Portrait of Adv. Manilal G" class="adv-photo w-28 sm:w-36 h-auto rounded-md self-start">
+          <div class="min-w-0">
+            <h3 class="text-xl font-semibold text-navy-800">Adv. Thomas Mathew</h3>
+            <p class="text-sm font-medium text-gold-dark">Partner · Corporate &amp; Banking</p>
+            <p class="mt-2 text-xs text-slate-500"></p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Advises banks, NBFCs and companies on recovery, SARFAESI, insolvency and regulatory compliance.</p>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Banking</span><span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Insolvency</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-navy-800">
+    <div class="max-w-7xl mx-auto px-6 py-14 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <h2 class="text-2xl lg:text-3xl font-bold text-white max-w-xl">Want to discuss your matter with one of our advocates?</h2>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a data-wa href="#" class="btn btn-gold"><i data-lucide="message-circle" class="h-4 w-4"></i>WhatsApp Us</a>
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

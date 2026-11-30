@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+window.onerror=function(msg,src,line,col,err){window.parent.postMessage({type:'app-error',message:msg,source:src,lineno:line,colno:col,stack:err&&err.stack||''},'*');};
+window.onunhandledrejection=function(e){window.parent.postMessage({type:'app-error',message:'Unhandled promise rejection: '+(e.reason&&e.reason.message||e.reason||'unknown'),stack:e.reason&&e.reason.stack||''},'*');};
+window.addEventListener('error',function(e){var t=e&&e.target;if(t&&t!==window&&t.tagName==='SCRIPT'){var u=t.src||'';window.parent.postMessage({type:'app-error',message:'Failed to load script'+(u?': '+u:' (inline module)'),source:u},'*');}},true);
+(function(){var _f=window.fetch;window.fetch=function(){var a=arguments,u=typeof a[0]==='string'?a[0]:(a[0]&&a[0].url)||'';var p=_f.apply(this,a);p.then(function(r){if(r.status===500){r.clone().text().then(function(b){window.parent.postMessage({type:'fetch-error',url:u,status:500,body:b},'*');}).catch(function(){window.parent.postMessage({type:'fetch-error',url:u,status:500,body:''},'*');});}}).catch(function(e){window.parent.postMessage({type:'fetch-error',url:u,status:0,body:e.message||'fetch failed'},'*');});return p;};})();
+</script>
+<script src="https://builder.puter.com/runtime.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | SAG Legal Associates, Kochi</title>
+<meta name="description" content="Contact our Kochi law firm for litigation, arbitration and mediation. Call, WhatsApp, email or visit our office.">
+<meta name="theme-color" content="#0f1f3d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tw-config.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <!-- puter-pwa: generated, do not edit -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Varma">
+    <!-- /puter-pwa -->
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-hero">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="eyebrow !text-gold">Contact Us</p>
+      <h1 class="mt-4 font-bold text-white">Let's discuss your matter</h1>
+      <p class="lead mt-4 text-white/70">Individuals and corporates — we respond promptly.</p>
+    </div>
+  </section>
+
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-5 gap-10">
+
+      <!-- Form -->
+      <div class="lg:col-span-3">
+        <div class="card p-6 sm:p-8">
+          <h2 class="text-2xl font-bold text-navy-800">Send an enquiry</h2>
+          <p class="mt-2 text-sm text-slate-600">Fill in the details below. Your enquiry opens in WhatsApp (or email) ready to send to our team.</p>
+
+          <form id="enquiryForm" class="mt-7 grid gap-5 sm:grid-cols-2" novalidate>
+            <div><label class="lbl" for="name">Full name *</label><input id="name" class="field" required autocomplete="name" placeholder="Your name"></div>
+            <div><label class="lbl" for="company">Company (if applicable)</label><input id="company" class="field" autocomplete="organization" placeholder="Company name"></div>
+            <div><label class="lbl" for="phone">Phone *</label><input id="phone" type="tel" class="field" required autocomplete="tel" placeholder="+91 ..."></div>
+            <div><label class="lbl" for="email">Email</label><input id="email" type="email" class="field" autocomplete="email" placeholder="you@example.com"></div>
+            <div class="sm:col-span-2">
+              <label class="lbl" for="type">Type of matter</label>
+              <select id="type" class="field">
+                <option>Litigation</option>
+                <option>Arbitration</option>
+                <option>Mediation / Conciliation</option>
+                <option>Corporate / Commercial</option>
+                <option>Property / Real Estate</option>
+                <option>Family / Criminal</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2"><label class="lbl" for="message">Brief description *</label><textarea id="message" rows="5" class="field" required placeholder="Briefly describe your matter, the parties involved and the forum, if any."></textarea></div>
+            <p id="formError" class="sm:col-span-2 text-sm text-red-600 hidden" role="alert">Please fill in your name, phone number and a short description.</p>
+            <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3">
+            <button type="button" id="sendGmail" class="btn btn-gold"><i data-lucide="mail" class="h-4 w-4"></i>Send via Gmail</button>
+            <button type="button" id="sendOutlook" class="btn btn-outline-dark"><i data-lucide="mail" class="h-4 w-4"></i>Send via Outlook</button>
+          </div>
+            <p class="sm:col-span-2 text-xs text-slate-500">Submitting this form does not create a lawyer–client relationship. Please do not share confidential documents until we confirm engagement.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Details -->
+      <aside class="lg:col-span-2 space-y-5">
+        <div class="card p-6">
+          <h2 class="text-xl font-bold text-navy-800">Our office</h2>
+          <ul class="mt-5 space-y-5 text-sm">
+            <li class="flex gap-4"><span class="h-10 w-10 shrink-0 rounded-lg bg-navy-800 grid place-items-center"><i data-lucide="map-pin" class="h-5 w-5 text-gold"></i></span><div><p class="font-semibold text-navy-800">Address</p><p class="text-slate-600 mt-0.5" data-fill="address"></p></div></li>
+            <li class="flex gap-4"><span class="h-10 w-10 shrink-0 rounded-lg bg-navy-800 grid place-items-center"><i data-lucide="phone" class="h-5 w-5 text-gold"></i></span><div><p class="font-semibold text-navy-800">Phone</p><a data-fill="phoneLink" href="#" class="text-slate-600 hover:text-navy-800 mt-0.5 inline-block"><span data-fill="phoneDisplay"></span></a></div></li>
+            <li class="flex gap-4"><span class="h-10 w-10 shrink-0 rounded-lg bg-navy-800 grid place-items-center"><i data-lucide="mail" class="h-5 w-5 text-gold"></i></span><div class="min-w-0"><p class="font-semibold text-navy-800">Email</p><a data-fill="emailLink" href="#" class="text-slate-600 hover:text-navy-800 mt-0.5 inline-block break-all"><span data-fill="email"></span></a></div></li>
+            <li class="flex gap-4"><span class="h-10 w-10 shrink-0 rounded-lg bg-navy-800 grid place-items-center"><i data-lucide="clock" class="h-5 w-5 text-gold"></i></span><div><p class="font-semibold text-navy-800">Office hours</p><p class="text-slate-600 mt-0.5" data-fill="hours"></p></div></li>
+          </ul>
+        </div>
+        <div class="rounded-xl bg-navy-800 p-6 text-white">
+          <h2 class="text-xl font-bold">Need to talk right now?</h2>
+          <p class="mt-2 text-sm text-white/70">Message us on WhatsApp for a quick response.</p>
+          <a data-wa href="#" class="btn mt-5 w-full" style="background:#25D366;color:#073b1d"><i data-lucide="message-circle" class="h-4 w-4"></i>Chat on WhatsApp</a>
+        </div>
+        <div class="card p-6">
+          <h3 class="font-sans font-semibold text-navy-800">For corporates &amp; arbitration referrals</h3>
+          <p class="mt-2 text-sm text-slate-600">Include the contract, forum or institution, claim value and any hearing dates in your message so we can allocate the right advocate quickly.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="bg-ivory py-14">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl font-bold text-navy-800">Find us in Kochi</h2>
+      <div class="mt-6 rounded-xl overflow-hidden border border-slate-200">
+        <iframe title="Map showing Pure Court Side Building, Kochi"
+          class="w-full h-[320px] sm:h-[400px]"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=9.989362,76.279609(Pure%20Court%20Side%20Building)&z=17&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/site.js"></script>
+<script>
+  var form = document.getElementById('enquiryForm'), err = document.getElementById('formError');
+  function build() {
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    if (!v('name') || !v('phone') || !v('message')) { err.classList.remove('hidden'); return null; }
+    err.classList.add('hidden');
+    return 'New enquiry from website\n\nName: ' + v('name') +
+      (v('company') ? '\nCompany: ' + v('company') : '') +
+      '\nPhone: ' + v('phone') +
+      (v('email') ? '\nEmail: ' + v('email') : '') +
+      '\nMatter type: ' + v('type') + '\n\nDetails: ' + v('message');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var t = build(); if (!t) return;
+    window.open('https://wa.me/' + window.FIRM.whatsapp + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  });
+  function mailParts() {
+  var t = build(); if (!t) return null;
+  return {
+    to: window.FIRM.email,
+    subject: 'Website enquiry – ' + document.getElementById('type').value,
+    body: t
+  };
+}
+document.getElementById('sendGmail').addEventListener('click', function () {
+  var m = mailParts(); if (!m) return;
+  window.open('https://mail.google.com/mail/?view=cm&fs=1' +
+    '&to=' + encodeURIComponent(m.to) +
+    '&su=' + encodeURIComponent(m.subject) +
+    '&body=' + encodeURIComponent(m.body), '_blank', 'noopener');
+});
+document.getElementById('sendOutlook').addEventListener('click', function () {
+  var m = mailParts(); if (!m) return;
+  window.open('https://outlook.live.com/mail/0/deeplink/compose' +
+    '?to=' + encodeURIComponent(m.to) +
+    '&subject=' + encodeURIComponent(m.subject) +
+    '&body=' + encodeURIComponent(m.body), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
